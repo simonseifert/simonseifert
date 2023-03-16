@@ -1,6 +1,7 @@
 <h1 align="center">Hi 👋, I'm Simon</h1>
 <h3 align="center">A passionate frontend developer from Croatia</h3>
 
+
 - 🌱 I’m currently learning **HTML & CSS**
 
 - 👨‍💻 All of my projects are available at [https://github.com/simonseifert](https://github.com/simonseifert)
