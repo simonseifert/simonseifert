@@ -25,6 +25,6 @@
     <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/></a> 
 </p><br>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=simonseifert&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"/><br>
+<img src="https://github-readme-stats.vercel.app/api/top-langs?username=simonseifert&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"/><br><br>
 <img src="https://komarev.com/ghpvc/?username=simonseifert&label=Profile%20views&color=0e75b6&style=flat" alt="simonseifert" />
 		
