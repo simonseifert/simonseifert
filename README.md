@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Simon</h1>
-<h3 align="center">A passionate frontend developer from Croatia</h3>
+<h3 align="center">A wannabe frontend developer from Croatia</h3>
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
