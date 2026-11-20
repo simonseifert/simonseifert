@@ -1,6 +1,6 @@
 ### Hi, I'm Simon 👋
 
-I make modern software for businesses, from Rijeka, Croatia.
+I make modern software for businesses.
 
 Websites that get found, inquiry systems that answer, and automation that takes the manual work off small firms. On the side I build tools for AI agents: MCP servers, Claude Code skills and data pipelines I use every day.
 
