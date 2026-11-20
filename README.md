@@ -1,30 +1,21 @@
-<h1 align="center">Hi, I'm Simon</h1>
-<h3 align="center">A wannabe frontend developer from Croatia</h3>
+### Hi, I'm Simon 👋
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/></a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/></a>
-	<a href="https://www.mozilla.org/firefox/" target="_blank" rel="noreferrer">
-		<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firefox/firefox-plain.svg" height="40" width="52" alt="firefox logo"/>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/></a>
-	<a href="https://ubuntu.com/" target="_blank" rel="noreferrer">
-		<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-plain.svg" height="40" width="52" alt="ubuntu logo"/>
-  <a href="https://vscodium.com/" target="_blank" rel="noreferrer">
-		<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" width="52" alt="vscode logo"/>
-</p>
+I make modern software for businesses, from Rijeka, Croatia.
 
-<h3 align="left">Currently learning:</h3>
-<p align="left">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/></a>
-  <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/></a> 
-</p><br>
+Websites that get found, inquiry systems that answer, and automation that takes the manual work off small firms. On the side I build tools for AI agents: MCP servers, Claude Code skills and data pipelines I use every day.
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=simonseifert&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"/><br><br>
-<img src="https://komarev.com/ghpvc/?username=simonseifert&label=Profile%20views&color=0e75b6&style=flat" alt="simonseifert" />
-		
+**Open source**
+
+| | |
+|---|---|
+| [**whatsapp-mcp-pro**](https://github.com/simonseifert/whatsapp-mcp-pro) | Self-hosted WhatsApp MCP server for AI agents: semantic search over your full history, local voice transcription, and send safety. Go + Python, 35 tools. |
+| [**merlin-mcp**](https://github.com/simonseifert/merlin-mcp) | Read-only MCP server for Merlin, the Moodle that Croatian universities run: grades, deadlines, files and messages, with phone-approved sends. |
+| [**living-docs**](https://github.com/simonseifert/living-docs) | Claude Code skill that keeps a living brief for every tool in your stack: docs, pricing, changelog, status and gotchas. |
+| [**osint-intel**](https://github.com/simonseifert/osint-intel) | Keyless-first OSINT toolkit that verifies its own findings and writes a graded brief. |
+| [**social-corpus**](https://github.com/simonseifert/social-corpus) | Searchable back-catalogue of public social posts, turned into content briefs. |
+
+**Stack:** TypeScript · Python · Go · Astro · Next.js · Cloudflare Workers · Vercel · Claude / MCP
+
+**Earlier:** co-founder and CTO of [Arden](https://ardenvase.com), a smart vase I started at 18, and co-founder of Karl Media.
+
+[simonseifert.com](https://simonseifert.com) · [LinkedIn](https://www.linkedin.com/in/simonseifert) · simon@seifert.hr
