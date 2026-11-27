@@ -19,7 +19,7 @@ Websites that get found, inquiry systems that answer, and automation that takes 
 **Recently shipped**
 
 <!-- recent:start -->
-- [**merlin-mcp**](https://github.com/simonseifert/merlin-mcp): Merge #13: dashboard direct mode, each student signs in with their own Merlin (2026-11-26)
+- [**merlin-mcp**](https://github.com/simonseifert/merlin-mcp): Tests: load the sign-in signature check without React (2026-11-27)
 - [**living-docs**](https://github.com/simonseifert/living-docs): reach skill: intel is corpus now (2026-11-02)
 - [**social-corpus**](https://github.com/simonseifert/social-corpus): Confirmed-empty accounts: two vendors agreeing on "no posts" is a sync, not a failure (2026-10-25)
 - [**osint-intel**](https://github.com/simonseifert/osint-intel): locations: pin connections to the checked address; unwrap IPv6 wrappers (2026-10-24)
