@@ -5,8 +5,6 @@
 
 I build websites, tools and apps for small businesses in Croatia, from Rijeka: sites that get found, inquiry systems that answer, and automation that takes the repetitive work off. On the side I build tools for AI agents: MCP servers, Claude Code skills and data pipelines I use every day.
 
-**Now:** a contact page that opens from an NFC chip in my phone case ([simonseifert.com/link](https://simonseifert.com/link), 50 KB), and inquiry systems for local firms.
-
 ### Proof
 
 | | |
