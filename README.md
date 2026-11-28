@@ -1,12 +1,23 @@
-### Hi, I'm Simon 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.jpg">
+  <img alt="Simon Seifert. I make modern software for businesses." src="./assets/banner-light.jpg">
+</picture>
 
-I make modern software for businesses.
+I build websites, tools and apps for small businesses in Croatia, from Rijeka: sites that get found, inquiry systems that answer, and automation that takes the repetitive work off. On the side I build tools for AI agents: MCP servers, Claude Code skills and data pipelines I use every day.
 
-**Now:** launching my new site and building inquiry systems for local firms.
+**Now:** a contact page that opens from an NFC chip in my phone case ([simonseifert.com/link](https://simonseifert.com/link), 50 KB), and inquiry systems for local firms.
 
-Websites that get found, inquiry systems that answer, and automation that takes the manual work off small firms. On the side I build tools for AI agents: MCP servers, Claude Code skills and data pipelines I use every day.
+### Proof
 
-**Open source**
+| | |
+|---|---|
+| **0.96 s** on 4G | The holiday-rental site I rebuilt for Babylonica. The home page went from 18.1 MB to 0.7 MB (25× lighter). [Case](https://simonseifert.com/en/for-hosts) |
+| **35 tools** | [whatsapp-mcp-pro](https://github.com/simonseifert/whatsapp-mcp-pro), a self-hosted WhatsApp MCP server with semantic search over full history and local voice transcription |
+| **100 / 100 / 100 / 100** | Lighthouse mobile on [simonseifert.com](https://simonseifert.com), rebuilt from Next.js to Astro |
+| **4 awards** | [Arden](https://ardenvase.com), the smart vase I co-founded at 18 as CTO |
+| **2,500+** | contributions in the last year |
+
+### Open source
 
 | | |
 |---|---|
@@ -15,8 +26,9 @@ Websites that get found, inquiry systems that answer, and automation that takes 
 | [**living-docs**](https://github.com/simonseifert/living-docs) | Claude Code skill that keeps a living brief for every tool in your stack: docs, pricing, changelog, status and gotchas. |
 | [**osint-intel**](https://github.com/simonseifert/osint-intel) | Keyless-first OSINT toolkit that verifies its own findings and writes a graded brief. |
 | [**social-corpus**](https://github.com/simonseifert/social-corpus) | Searchable back-catalogue of public social posts, turned into content briefs. |
+| [**cue**](https://github.com/simonseifert/cue) | Open-source macOS AI copilot that floats over your screen and stays hidden from screen shares. Bring your own key. |
 
-**Recently shipped**
+### Recently shipped
 
 <!-- recent:start -->
 - [**merlin-mcp**](https://github.com/simonseifert/merlin-mcp): Tests: load the sign-in signature check without React (2026-11-27)
@@ -27,6 +39,6 @@ Websites that get found, inquiry systems that answer, and automation that takes 
 
 **Stack:** TypeScript · Python · Go · Astro · Next.js · Cloudflare Workers · Vercel · Claude / MCP
 
-**Earlier:** co-founder and CTO of [Arden](https://ardenvase.com), a smart vase I started at 18, and co-founder of Karl Media.
+**Earlier:** co-founder and CTO of [Arden](https://ardenvase.com), and co-founder of Karl Media.
 
-[simonseifert.com](https://simonseifert.com) · [LinkedIn](https://www.linkedin.com/in/simonseifert) · simon@seifert.hr
+**Contact:** [simonseifert.com](https://simonseifert.com) · [save my contact](https://simonseifert.com/simon-seifert.vcf) · [LinkedIn](https://www.linkedin.com/in/simonseifert) · simon@seifert.hr
