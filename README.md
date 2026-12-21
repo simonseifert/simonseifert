@@ -29,9 +29,9 @@ I build websites, tools and apps for small businesses in Croatia, from Rijeka: s
 ### Recently shipped
 
 <!-- recent:start -->
-- [**merlin-mcp**](https://github.com/simonseifert/merlin-mcp): Update unpdf to 3.0 and dev tools (wrangler 4.173, workers-types, @types/node) (2026-12-15)
+- [**merlin-mcp**](https://github.com/simonseifert/merlin-mcp): Update unpdf to 3.0 and dev tools (wrangler 4.173, workers-types, @types/node) (2026-12-21)
+- [**living-docs**](https://github.com/simonseifert/living-docs): docs: pick the newest run log when old and new log names mix (2026-12-20)
 - [**mapa-udruga-za-mlade**](https://github.com/simonseifert/mapa-udruga-za-mlade): Dokumentacija: kompresija (2026-12-15)
-- [**living-docs**](https://github.com/simonseifert/living-docs): reach skill: intel is corpus now (2026-11-02)
 - [**social-corpus**](https://github.com/simonseifert/social-corpus): Confirmed-empty accounts: two vendors agreeing on "no posts" is a sync, not a failure (2026-10-25)
 - [**osint-intel**](https://github.com/simonseifert/osint-intel): locations: pin connections to the checked address; unwrap IPv6 wrappers (2026-10-24)
 <!-- recent:end -->
